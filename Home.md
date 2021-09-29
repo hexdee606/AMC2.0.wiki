@@ -1,20 +1,28 @@
 # AMC- Automatic Media Access Control [MAC] Address Spoofing Tool
 
-<h3 align="center">
+<p align='center'>
+<img align='center' src='https://github.com/hexdee606/AMC2.0/blob/main/User/Banner.png'>
+</p>
+
+<p align='center'>
+ <a href='https://github.com/hexdee606/AMC2.0/wiki/Home/_edit#about'>
+  <img align='center' src='https://badgen.net/badge/Project/Info/blue?icon=information'>
+ </a>
  
- <img src='https://github.com/hexdee606/AMC2.0/blob/main/User/Banner.png'>
+ <img align='center' src='https://badgen.net/badge/Open%20Source%3F/Yes%20%21/blue'>
 
- [![info](https://badgen.net/badge/Project/Info/blue?icon=information)](https://github.com/hexdee606/AMC2.0#readme)
- [![Open source](https://badgen.net/badge/Open%20Source%3F/Yes%20%21/blue)](#)
- [![CC-0 license](https://img.shields.io/badge/License-CC--0-blue.svg)](https://github.com/hexdee606/AMC2.0/blob/main/LICENSE)
- [![Python](https://badgen.net/badge/Made%20with/Python3/blue)](https://github.com/hexdee606/AMC2.0#readme)
- [![status](https://badgen.net/badge/Status/Beta/yellow)](#)
+ <a href='https://github.com/hexdee606/AMC2.0/blob/main/LICENSE'>
+  <img align='center' src='https://img.shields.io/badge/License-CC--0-blue.svg'>
+ </a>
 
-</h3>
+ <img align='center' src='https://badgen.net/badge/Made%20with/Python3/blue'>
+
+ <img align='center' src='https://badgen.net/badge/Status/Beta/yellow'>
+</p>
 
 ## **About**
 
-**AMC (Automatic Media Access Control [MAC] Address Spoofing tool), Helps you to protect your real network hardware identity. Each entered time interval your hardware address was changed automatically. without interrupting your internet connection.**
+**AMC (Automatic Media Access Control [MAC] Address Spoofing tool), helps you to protect your real network hardware identity. Each entered time interval your hardware address was changed automatically. without interrupting your internet connection.**
 
 ## Tested On 
 
@@ -159,6 +167,35 @@ cd dist
     
     -v/--version	: Version information.
 
+
+## Use AMC-2.0
+
+> #### Method 1: Using `python3`
+
+```console
+ sudo python3 amc.py -i eth0 -t 30
+```
+
+> #### Method 2 : Using `shell script`
+
+```console
+sh ./amc.sh
+```
+
+> #### Method 3 : Using `desktop file`
+
+```
+Double click on run-amc.desktop
+```
+
+> #### Method 4 : By creating an `executable` file
+
+```console
+cd dist
+```
+```console
+./amc -i eth0 -t 30
+```
 
 ## Troubleshooting methods:
 
